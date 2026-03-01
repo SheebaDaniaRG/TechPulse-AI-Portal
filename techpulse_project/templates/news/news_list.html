@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>📰 Latest Tech News</h2>
+
+{% for news in object_list %}
+<div class="card">
+    <h3>{{ news.title }}</h3>
+    <p>{{ news.description }}</p>
+    <a class="btn" href="{{ news.link }}">Read More</a>
+</div>
+{% endfor %}
+
+{% endblock %}

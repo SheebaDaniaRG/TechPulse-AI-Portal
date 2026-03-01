@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>🔥 Trending AI Tools</h2>
+
+{% for tool in object_list %}
+<div class="card">
+    <h3>{{ tool.name }}</h3>
+    <p><b>Company:</b> {{ tool.company }}</p>
+    <a class="btn" href="{{ tool.id }}/">View Details</a>
+</div>
+{% endfor %}
+
+{% endblock %}
